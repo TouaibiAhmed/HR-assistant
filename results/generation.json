@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "llm": "groq/openai/gpt-oss-20b",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "judge": true,
+    "timestamp": "2026-12-16T19:57:31",
+    "planned": 20,
+    "done": 12
+  },
+  "summary": {
+    "overall": {
+      "n": 12,
+      "citation_validity": 0.9167,
+      "citation_coverage": 0.8472,
+      "candidate_precision": 0.8472,
+      "candidate_recall": 0.5167,
+      "faithfulness": 1.0,
+      "relevance": 0.9792
+    },
+    "by_type": {
+      "education": {
+        "n": 2,
+        "citation_validity": 1.0,
+        "citation_coverage": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 0.65,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+      },
+      "experience_filter": {
+        "n": 2,
+        "citation_validity": 1.0,
+        "citation_coverage": 0.8333,
+        "candidate_precision": 0.75,
+        "candidate_recall": 0.3,
+        "faithfulness": 1.0,
+        "relevance": 0.875
+      },
+      "job_description_match": {
+        "n": 2,
+        "citation_validity": 0.5,
+        "citation_coverage": 0.5,
+        "candidate_precision": 0.5,
+        "candidate_recall": 0.1,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+      },
+      "language": {
+        "n": 2,
+        "citation_validity": 1.0,
+        "citation_coverage": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 0.65,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+      },
+      "paraphrased": {
+        "n": 2,
+        "citation_validity": 1.0,
+        "citation_coverage": 0.75,
+        "candidate_precision": 0.8333,
+        "candidate_recall": 0.5,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+      },
+      "skill_lookup": {
+        "n": 2,
+        "citation_validity": 1.0,
+        "citation_coverage": 1.0,
+        "candidate_precision": 1.0,
+        "candidate_recall": 0.9,
+        "faithfulness": 1.0,
+        "relevance": 1.0
+      }
+    },
+    "n_unanswerable": 0,
+    "refusal_accuracy": null,
+    "false_refusal_rate": 0.0
+  },
+  "per_question": [
+    {
+      "id": "q001",
+      "type": "skill_lookup",
+      "question": "Which candidates know SQL?",
+      "answer": "Candidates who demonstrate knowledge of SQL:\n\n- 28126340 – listed “Sql”, “Sql Server”, “Microsoft Sql Server” in skills and performed SQL‑based database migrations in experience. [28126340, skills] [28126340, experience]  \n- 18187364 – wrote custom SQL, PL/SQL, and performed SQL tuning in experience; “SQL” appears in skills. [18187364, experience] [18187364, skills]  \n- 29051656 – education lists SQL*PLUS, PL/SQL, and experience includes SQL tuning and query analysis. [29051656, education] [29051656, experience]  \n- 25959103 – skills include “sql”, “MS SQL”; experience involves managing an MS SQL database. [25959103, skills] [25959103, experience]  \n- 13385306 – skills list “SQL”, “Oracle SQL”, “Microsoft SQL Server”; summary references SQL usage. [13385306, skills] [13385306, summary]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 1.0,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q002",
+      "type": "skill_lookup",
+      "question": "Find candidates who use AutoCAD.",
+      "answer": "54227873 [54227873, skills]  \n20390397 [20390397, skills]  \n17488801 [17488801, skills]  \n24322804 [24322804, skills]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.8,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q013",
+      "type": "experience_filter",
+      "question": "HR professionals with at least 15 years of experience.",
+      "answer": "**HR professionals with ≥15 years of experience**\n\n- 21830565 – Certified HR professional with 15 years background. [21830565, summary]  \n- 15041689 – HR professional offering over 15 years of progressive experience. [15041689, summary]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 0.6666666666666666,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.4,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q014",
+      "type": "experience_filter",
+      "question": "Engineering candidates with more than 20 years of experience.",
+      "answer": "64468610 [64468610, summary], 37792474 [37792474, summary]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 0.5,
+      "candidate_recall": 0.2,
+      "faithfulness": 1.0,
+      "relevance": 0.75
+    },
+    {
+      "id": "q023",
+      "type": "education",
+      "question": "Which candidates hold a PhD?",
+      "answer": "Candidates with a PhD: 18024825 [18024825, education] and 28923650 [28923650, education].",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.5,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q024",
+      "type": "education",
+      "question": "Find candidates with an MBA.",
+      "answer": "17681064 – MBA Degree [17681064, summary]  \n20969845 – MBA in Business Administration [20969845, education]  \n17880988 – MBA from Johnson and Wales University [17880988, education]  \n20918464 – MBA in Finance & Marketing [20918464, education]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.8,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q033",
+      "type": "language",
+      "question": "Which candidates speak Spanish?",
+      "answer": "Candidates who speak Spanish: 28175164 [28175164, languages], 23155093 [23155093, languages] and [23155093, skills], 28326441 [28326441, education] and [28326441, summary], 24611721 [24611721, languages] and [24611721, education].",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.8,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q034",
+      "type": "language",
+      "question": "Find candidates who speak Chinese (Mandarin or Cantonese).",
+      "answer": "Candidates who speak Chinese (Mandarin or Cantonese):\n\n- 91153752 – Mandarin listed in skills. [91153752, skills]  \n- 18795567 – Chinese (Fluent) listed in languages. [18795567, languages]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.5,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q041",
+      "type": "paraphrased",
+      "question": "Who can take care of processing employees' pay checks?",
+      "answer": "Candidate 14256329, 80162314, and 17422560 can take care of processing employees’ pay checks.  \n[14256329, experience] [80162314, experience] [17422560, experience]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 0.5,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.6,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q042",
+      "type": "paraphrased",
+      "question": "Who has built or coded websites?",
+      "answer": "- 12763627 – built/coded websites (ASP.Net Web Developer, migrated IU Print website, created web‑based applications) [12763627, experience]  \n- 64468610 – built/coded websites (web services, dynamic HTML5 player page, JavaScript source for web player) [64468610, experience]  \n- 39295103 – built/coded websites (developed application framework for thin‑client web applications, handled web application issues) [39295103, experience]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 0.6666666666666666,
+      "candidate_recall": 0.4,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q053",
+      "type": "job_description_match",
+      "question": "Job: Senior Systems Administrator. Needs 8+ years of experience, Windows Server and Active Directory, VMware a plus.",
+      "answer": "Candidate 27770859 meets the requirements:  \n- > 8 years of experience (Associate Director 2000‑2014, IT Administrator 2014‑present) [27770859, experience]  \n- Proficient with Windows Server and Active Directory [27770859, skills]  \n- VMware administration (5‑host, 40‑server farm) [27770859, skills]",
+      "refused": false,
+      "citation_validity": 1.0,
+      "citation_coverage": 1.0,
+      "candidate_precision": 1.0,
+      "candidate_recall": 0.2,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    },
+    {
+      "id": "q054",
+      "type": "job_description_match",
+      "question": "Job: Payroll Specialist. Must have hands-on payroll processing with ADP or PeopleSoft.",
+      "answer": "- 11763983 – has ADP Payroll and PeopleSoft experience【11763983, skills】【11763983, summary】  \n- 28175164 – has PeopleSoft and ADP skills and payroll‑related experience【28175164, skills】【28175164, experience】  \n- 73077810 – has ADP skills and payroll expertise【73077810, skills】【73077810, summary】  \n- 15041689 – has ADP and PeopleSoft skills and payroll‑related experience【15041689, skills】【15041689, experience】  \n- 20993320 – has ADP payroll skills and payroll processing experience【20993320, skills】【20993320, experience】",
+      "refused": false,
+      "citation_validity": 0.0,
+      "citation_coverage": 0.0,
+      "candidate_precision": 0.0,
+      "candidate_recall": 0.0,
+      "faithfulness": 1.0,
+      "relevance": 1.0
+    }
+  ]
+}

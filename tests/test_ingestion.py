@@ -9,10 +9,10 @@ import pytest
 from langchain_core.embeddings import Embeddings
 from langchain_qdrant import SparseEmbeddings, SparseVector
 
-from src.ingestion.anonymizer import anonymize
-from src.ingestion.indexer import CVIndex
-from src.ingestion.pipeline import ingest_cv
-from src.ingestion.sectioner import chunk_words, section_and_chunk
+from hr_assistant.ingestion.anonymizer import anonymize
+from hr_assistant.ingestion.indexer import CVIndex
+from hr_assistant.ingestion.pipeline import ingest_cv
+from hr_assistant.ingestion.sectioner import chunk_words, section_and_chunk
 
 CV_V1 = """Jane Doe
 jane.doe@mail.com  +33 6 12 34 56 78
@@ -78,8 +78,8 @@ def index():
 
 
 def _ingest(tmp_path, monkeypatch, index, text):
-    monkeypatch.setattr("src.config.PROCESSED_DIR", tmp_path / "processed")
-    monkeypatch.setattr("src.ingestion.metadata_extractor.config.PROCESSED_DIR", tmp_path / "processed")
+    monkeypatch.setattr("hr_assistant.config.PROCESSED_DIR", tmp_path / "processed")
+    monkeypatch.setattr("hr_assistant.ingestion.metadata_extractor.config.PROCESSED_DIR", tmp_path / "processed")
     cv = tmp_path / "cv.txt"
     cv.write_text(text, encoding="utf-8")
     return ingest_cv(cv, "42", "IT", index=index, llm=fake_llm, refresh_metadata=True)

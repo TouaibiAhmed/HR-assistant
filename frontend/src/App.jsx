@@ -95,7 +95,7 @@ export default function App() {
         {healthError && (
           <div className="notice error">
             The API at <code>/api</code> did not respond ({healthError}). Open Docker Desktop, then start the app
-            with <code>run_app.bat</code>.
+            with <code>run.bat</code>.
           </div>
         )}
         {view === "ask" && <AskView onOpenProfile={openProfile} />}

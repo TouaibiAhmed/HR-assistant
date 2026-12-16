@@ -3,9 +3,9 @@ from __future__ import annotations
 
 import pytest
 
-from src.ingestion.sectioner import Chunk
-from src.rag.answer import NOT_FOUND, answer_question, build_prompt
-from src.retrieval.hybrid import ChunkHit, Filters, HybridRetriever, group_by_candidate, rerank, rrf_fuse
+from hr_assistant.ingestion.sectioner import Chunk
+from hr_assistant.rag.answer import NOT_FOUND, answer_question, build_prompt
+from hr_assistant.retrieval.hybrid import ChunkHit, Filters, HybridRetriever, group_by_candidate, rerank
 from tests.test_ingestion import FakeReranker, make_index
 
 
@@ -19,11 +19,6 @@ def retriever():
         idx.add_chunks([Chunk("experience", 0, text)],
                        {"candidate_id": cid, "category": cat, "years_experience": yrs, "skills": skills})
     return HybridRetriever(idx)
-
-
-def test_rrf_rewards_agreement():
-    s = rrf_fuse([["a", "b"], ["b", "c"]])
-    assert s["b"] > s["a"] and s["b"] > s["c"]
 
 
 def test_search_ranks_sql_candidate_first(retriever):
@@ -42,6 +37,8 @@ def test_answer_prompt_and_not_found(retriever):
     calls = []
     res = answer_question("SQL?", retriever, llm=lambda p, **k: calls.append(p) or "Yes [1, experience]")
     assert "[1, experience]" in calls[0] and res["answer"].startswith("Yes")
+    res = answer_question("SQL?", retriever, llm=lambda p, **k: "Yes 【1, experience】")
+    assert res["answer"] == "Yes [1, experience]"
     empty = answer_question("x", retriever, Filters(required_skill="cobol"), llm=lambda p, **k: 1 / 0)
     assert empty["answer"] == NOT_FOUND
 

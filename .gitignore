@@ -1,12 +1,23 @@
+# Secrets
+.env
+kaggle.json
+
+# Python
 .venv/
 .venv-data/
 __pycache__/
 .pytest_cache/
-.env
-kaggle.json
+
+# Data and models (rebuilt with scripts/ and finetuning/)
 data/raw/*
 data/subset/*
 data/processed/
 !data/**/.gitkeep
 models/
+
+# Generated
 frontend/node_modules/
+finetuning/kernel-metadata.json
+results/pairs_generated.jsonl
+*_log.txt
+*.egg-info/

@@ -1,20 +1,26 @@
+# Ingestion
 pymupdf
-qdrant-client
-langchain-qdrant
-langchain-huggingface
-fastembed
-rank_bm25
-sentence-transformers
-mcp[cli]>=1.10,<2
-streamlit
-python-dotenv
-pandas
+python-docx
 kagglehub
+python-dotenv
+
+# Retrieval. These two are pinned together: newer langchain-qdrant releases require a
+# qdrant-client without RrfQuery, which breaks the hybrid search.
+langchain-qdrant==1.1.0
+qdrant-client==1.20.0
+langchain-huggingface
+sentence-transformers
+fastembed
+numpy
+
+# LLM providers (Groq and Ollama are called over HTTP)
 google-genai
 requests
-numpy
-pytest
-python-docx
+
+# MCP server, web API, tests
+mcp[cli]>=1.10,<2
 fastapi
 uvicorn
 python-multipart
+httpx
+pytest
