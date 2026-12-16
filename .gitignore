@@ -1,0 +1,12 @@
+.venv/
+.venv-data/
+__pycache__/
+.pytest_cache/
+.env
+kaggle.json
+data/raw/*
+data/subset/*
+data/processed/
+!data/**/.gitkeep
+models/
+frontend/node_modules/

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HR CV Assistant</title>
+    <script>
+      try {
+        var t = localStorage.getItem("hr-cv-theme");
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-HIMncukf.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C5oggp0f.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

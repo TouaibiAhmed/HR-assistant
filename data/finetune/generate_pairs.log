@@ -1,0 +1,24 @@
+WARNING groq JSON validation failed, retrying without strict JSON mode
+WARNING groq rate limited, waiting 6s (attempt 1/6)
+WARNING groq rate limited, waiting 4s (attempt 1/6)
+WARNING groq rate limited, waiting 2s (attempt 2/6)
+WARNING groq rate limited, waiting 12s (attempt 1/6)
+WARNING groq JSON validation failed, retrying without strict JSON mode
+WARNING groq rate limited, waiting 3s (attempt 3/6)
+WARNING groq rate limited, waiting 16s (attempt 1/6)
+WARNING groq connection error (ConnectionError), retrying
+WARNING groq rate limited, waiting 9s (attempt 1/6)
+WARNING groq rate limited, waiting 13s (attempt 1/6)
+WARNING groq rate limited, waiting 6s (attempt 1/6)
+WARNING groq JSON validation failed, retrying without strict JSON mode
+WARNING groq rate limited, waiting 11s (attempt 3/6)
+WARNING groq: rate limit / quota exhausted (server asked to wait 124s)
+WARNING groq: rate limit / quota exhausted (server asked to wait 336s)
+WARNING groq: rate limit / quota exhausted (server asked to wait 302s)
+660 train chunks, 3 already done, processing 657
+Rate limit on 12334140::summary::0: groq: rate limit / quota exhausted (server asked to wait 124s)
+Rate limit on 12334140::summary::1: groq: rate limit / quota exhausted (server asked to wait 336s)
+Rate limit on 12334140::summary::2: groq: rate limit / quota exhausted (server asked to wait 302s)
+LLM quota seems exhausted; stopping. Re-run later to resume.
+Generated 49 pairs this run (dropped 2 copied queries, 0 without a BM25 negative).
+Total pairs in C:\Users\HEDI\Desktop\HR\data\finetune\pairs.jsonl: 58. Train chunks remaining: 636.
